@@ -12,3 +12,16 @@ test
 | 3 || aaa || ddd, cccBecccn || zz|| NST0 || - 
 |-
 |}
+
+{|
+! # !! CRSID !! Surname, In. !! Coll !! Tripos !! Comments 
+|-
+| 1 || aaa || ddd, cccBecccn || zz|| NST0 || - 
+|-
+| 2 || aaa || ddd, cccBecccn || zz|| NST0 || - 
+|-
+| 5 || aaa || ddd, cccBecccn || zz|| NST0 || - 
+|-
+| 3 || aaa || ddd, cccBecccn || zz|| NST0 || - 
+|-
+|}
